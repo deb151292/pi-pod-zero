@@ -1,0 +1,15 @@
+[Unit]
+Description=Pi iPod Headless Service
+After=network.target mpd.service
+Requires=mpd.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pi-ipod-lite
+ExecStart=/usr/bin/python3 /home/pi/pi-ipod-lite/pi_ipod_headless.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
