@@ -1,4 +1,4 @@
-# Pi iPod Lite (Headless)
+# Pi Pod Zero (Headless)
 
 Minimal iPod-like music player for Raspberry Pi OS Lite using MPD.
 
@@ -18,8 +18,8 @@ Minimal iPod-like music player for Raspberry Pi OS Lite using MPD.
 - MPD installed and configured
 
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/deb151292/pi-pod-zero.git
+cd pi-pod-zero
 chmod +x setup_pi_ipod.sh
 ./setup_pi_ipod.sh
 ```
